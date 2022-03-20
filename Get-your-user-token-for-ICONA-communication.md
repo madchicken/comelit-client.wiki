@@ -11,7 +11,7 @@ You should get an output similar to this:
 Found hardware D407 MAC 0025291701ec, app HSrv version 1.5.0, system id ViP_, Home server - Comelit Hub 1 at IP X.X.X.X
 ```
 
-Use the provided IP and navigate to http://X.X.X.X:8080/ in your preferred browser. You will be prompted for a password: if nobody changed it, the default one is `admin`. Otherwise, you might need to reach out to who installed your system and get the right password.
+Use the provided IP and navigate to http://X.X.X.X:8080/ in your preferred browser. You will be prompted for a password: if nobody changed it, the default one is `comelit`. Otherwise, you might need to reach out to who installed your system and get the right password.
 
 Once you are in, click on the "Backup/Restore" section (Backup/Ripristino in Italian) and create a backup of your configuration. When ready, download it by clicking on its name. It's a [tar](https://fileinfo.com/extension/tar) file, you need to uncompress it. You should find a list of configuration files in it: what you need to look for is the `users.cfg` file, which is the one containing the token we are looking for. This file is gzipped, so you need to rename it to `users.gz` and gunzip it (you can use whatever you want to uncompress it, I used the command-line tool `gunzip`). Once expanded, open it with your preferred text editor, you should find something similar to this:
 
