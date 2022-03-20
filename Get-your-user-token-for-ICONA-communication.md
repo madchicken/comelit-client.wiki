@@ -15,6 +15,7 @@ Use the provided IP and navigate to http://X.X.X.X:8080/ in your preferred brows
 
 Once you are in, click on the "Backup/Restore" section (Backup/Ripristino in Italian) and create a backup of your configuration. When ready, download it by clicking on its name. It's a [tar](https://fileinfo.com/extension/tar) file, you need to uncompress it. You should find a list of configuration files in it: what you need to look for is the `users.cfg` file, which is the one containing the token we are looking for. This file is gzipped, so you need to rename it to `users.gz` and gunzip it (you can use whatever you want to uncompress it, I used the command-line tool `gunzip`). Once expanded, open it with your preferred text editor, you should find something similar to this:
 
+```
 mspUsersMap.0.0 = 4:2:2 5:2:0 6:4:"" 7:2:2 8:2:0 9:4:"" 10:4:"" 11:4:"" 12:4:"" 13:2:0 14:4:"" 15:2:0 16:2:0 17:4:"" 18:4:"" 19:2:2 20:4:"" 21:2:0
 mspUsersMap.0.1 = 4:2:2 5:2:1 6:4:"" 7:2:2 8:2:0 9:4:"" 10:4:"" 11:4:"" 12:4:"" 13:2:0 14:4:"" 15:2:0 16:2:0 17:4:"" 18:4:"" 19:2:2 20:4:"" 21:2:0
 mspUsersMap.0.2 = 4:2:1 5:2:2 6:4:"SU0EG" 7:2:2 8:2:0 9:4:"xxxxxxxxxxxxxxxxxxxxxxx" 10:4:"" 11:4:"email@test.com" 12:4:"" 13:2:0 14:4:"" 15:2:0 16:2:0 17:4:"" 18:4:"" 19:2:2 20:4:"" 21:2:0
