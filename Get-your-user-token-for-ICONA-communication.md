@@ -35,3 +35,8 @@ mspUsersMap.0.15 = 4:2:2 5:2:0 6:4:"" 7:2:2 8:2:0 9:4:"" 10:4:"" 11:4:"" 12:4:""
 ```
 
 grab the token (the one I marked with `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`) where you see the user you are using on your phone app. It's a 32 char long string.
+
+# Get your device token for ICONA communication (PUSH)
+
+After grabbing the config file (see above) decompress the file `pushing.cfg` file using the command `gunzip -S .cfg pushing.cfg` and get the token from the expanded file (second field, it's a 64 long string).
+
