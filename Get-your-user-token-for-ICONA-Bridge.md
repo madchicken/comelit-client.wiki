@@ -1,4 +1,4 @@
-# Get your user token for ICONA communication
+# Get your user token for ICONA Brigde communication
 
 **WARNING**: ICONA CLI only works with [the Comelit HUB](https://pro.comelitgroup.com/product/20003150). Serial Bridge is not supported.
 
